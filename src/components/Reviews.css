@@ -1,0 +1,63 @@
+.reviews-section {
+  background-color: var(--paper);
+  color: var(--ink);
+  padding: 8rem 0;
+  border-bottom: 1px solid var(--hairline-light);
+}
+
+.reviews-header {
+  display: flex;
+  align-items: baseline;
+  gap: 2rem;
+  margin-bottom: 6rem;
+}
+
+.rating-huge {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(8rem, 20vw, 16rem);
+  line-height: 0.8;
+  letter-spacing: -0.02em;
+}
+
+.rating-sub {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--ink);
+  max-width: 300px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 4rem;
+}
+
+.review-pullquote {
+  padding: 3rem;
+  border-left: 2px solid var(--ink);
+}
+
+.review-pullquote blockquote {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.4;
+  margin-bottom: 2rem;
+  font-weight: 500;
+}
+
+.review-pullquote cite {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.9rem;
+  font-style: normal;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .reviews-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .review-pullquote {
+    padding: 2rem 0 2rem 2rem;
+  }
+}

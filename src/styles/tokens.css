@@ -1,0 +1,11 @@
+:root {
+  --void: #0a0a0a;        /* primary dark background */
+  --ink: #050505;         /* deepest black, section seams, footer */
+  --paper: #f5f5f1;       /* warm off-white, alternating light sections */
+  --white: #ffffff;       /* headline text, CTA fill on dark */
+  --fog: #8c8c88;         /* muted/secondary text */
+  --accent: #ef4444;      /* splash of bright red */
+  --hairline-dark: rgba(255,255,255,0.14);
+  --hairline-light: rgba(0,0,0,0.14);
+  --radius: 2px;          /* near-square corners, not rounded/glassy */
+}

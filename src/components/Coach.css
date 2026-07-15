@@ -1,0 +1,105 @@
+.coach-section {
+  background-color: var(--void);
+  padding: 8rem 0;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.coach-editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 6rem;
+}
+
+.coach-hero-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.coach-hero-image img, .coach-secondary-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+.coach-headline {
+  font-size: clamp(4rem, 8vw, 8rem);
+  line-height: 0.85;
+  margin-bottom: 2rem;
+  color: var(--white);
+}
+
+.coach-bio-text {
+  font-size: 1.1rem;
+  color: var(--fog);
+  margin-bottom: 4rem;
+}
+
+.coach-secondary-image {
+  width: 75%;
+  aspect-ratio: 3/4;
+  margin-left: auto;
+}
+
+/* Tale of the Tape */
+.tape-stats {
+  border-top: 2px solid var(--white);
+  padding-top: 2rem;
+}
+.tape-header {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  margin-bottom: 2rem;
+}
+
+.tape-rows {
+  display: flex;
+  flex-direction: column;
+}
+.tape-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 1fr;
+  align-items: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--hairline-dark);
+  font-family: 'IBM Plex Mono', monospace;
+}
+.tape-num {
+  font-size: 1.5rem;
+  color: var(--fog);
+}
+.tape-label {
+  font-size: 1.2rem;
+  color: var(--white);
+}
+.tape-desc {
+  font-size: 0.9rem;
+  color: var(--fog);
+  text-align: right;
+}
+
+@media (max-width: 992px) {
+  .coach-editorial-grid {
+    grid-template-columns: 1fr;
+  }
+  .coach-hero-image {
+    aspect-ratio: 16/9;
+  }
+  .coach-secondary-image {
+    width: 100%;
+    aspect-ratio: 16/9;
+  }
+  .tape-row {
+    grid-template-columns: 50px 1fr;
+    gap: 1rem;
+  }
+  .tape-desc {
+    grid-column: 1 / -1;
+    text-align: left;
+    margin-left: calc(50px + 1rem);
+  }
+}
